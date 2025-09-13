@@ -4,5 +4,3 @@ TCP is a reliable byte stream delivery service that guarantees that all bytes re
 Transmission Control Protocol accepts data from a data stream, divides it into chunks, and adds a TCP header creating a TCP segment. The TCP segment is then encapsulated into an Internet Protocol (IP) datagram, and exchanged with peers.
 
 Processes transmit data by calling on the TCP and passing buffers of data as arguments. The TCP packages the data from these buffers into segments and calls on the internet module [e.g. IP] to transmit each segment to the destination TCP.
-
-![image](https://github.com/user-attachments/assets/36d6645c-381f-46c7-b36c-adac605a3886)
